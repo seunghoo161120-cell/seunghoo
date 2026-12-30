@@ -1,2 +1,2 @@
 # seunghoo
-aiaaaiaaaiaguxaiaiaiaaaaaaaaaaaaaaaaaaaaaaaa/&lt;&lt;&lt;&lt;&lt;aaadnroook
+어 실행프로그램은 여기서 다운하세요
