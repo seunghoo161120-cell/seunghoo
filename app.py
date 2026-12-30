@@ -2,7 +2,13 @@ import os
 # gradio와 langchain_openai 기능을 이 코드에 불러왔어요.
 import gradio as gr
 from langchain_openai import ChatOpenAI
-
+theme=gr.themes.Base(
+	primary_hue='green',
+	neutral_hue='slate',
+	spacing_size='lg',
+	radius_size='lg',
+	text_size='lg'
+)
 llm = ChatOpenAI(
 base_url="https://mlapi.run/e55afb4c-afa7-4b64-b80f-937f9000573e/v1",
 api_key=os.getenv("OPENAI_API_KEY"),
